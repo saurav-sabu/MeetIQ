@@ -139,6 +139,7 @@ celerybeat.pid
 .envrc
 .venv
 env/
+meet/
 venv/
 ENV/
 env.bak/
@@ -164,6 +165,7 @@ dmypy.json
 
 # pytype static type analyzer
 .pytype/
+__pycache__
 
 # Cython debug symbols
 cython_debug/

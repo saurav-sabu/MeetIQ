@@ -1,0 +1,12 @@
+langchain-core
+langchain-community
+langchain
+python-dotenv
+langchain-google-genai
+ipykernel
+langgraph
+faiss-cpu
+sentence-transformers
+langchain-huggingface
+fastapi
+uvicorn
